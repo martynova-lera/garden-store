@@ -1,0 +1,87 @@
+.header {
+  background-color: white;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 10px 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sideImage {
+  flex: 0 0 auto;
+}
+
+.sideImage img {
+  height: 30px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.navLink:hover {
+  color: #4CAF50;
+}
+
+/* Стили для иконки корзины */
+.cartContainer {
+  flex: 0 0 auto;
+  text-decoration: none;
+  position: relative;
+}
+
+.cartIconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartImage {
+  height: 30px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.cartContainer:hover .cartImage {
+  transform: scale(1.1);
+}
+
+.cartCount {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff4444;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  border: 2px solid white;
+}
